@@ -317,25 +317,6 @@ Uncomment baris debug di kode untuk troubleshooting:
 # print(f"Debug: {variable_name}")
 ```
 
-## 📈 Roadmap
-
-### Version 1.0 (Current)
-- ✅ Basic CRUD operations
-- ✅ Borrow/return system
-- ✅ Fine calculation
-- ✅ Search functionality
-
-### Version 1.1 (Planned)
-- 📧 Email notifications
-- 📊 Reports and statistics
-- 🔐 User authentication
-- 📱 Better UI/UX
-
-### Version 2.0 (Future)
-- 🌐 Web interface
-- 📚 Multiple library branches
-- 📖 E-book support
-- 🔄 Real-time sync
 
 ## 🤝 Contributing
 
