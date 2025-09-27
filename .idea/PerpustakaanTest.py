@@ -3,9 +3,7 @@ import os
 import sqlite3
 import datetime
 from unittest.mock import patch
-# Ganti 'perpustakaan' dengan nama file Python Anda
-# Misalnya jika file Anda bernama 'sistem_perpustakaan.py', ubah jadi:
-# import sistem_perpustakaan as app
+
 
 import perpustakaan as app  # Pastikan file perpustakaan.py ada di folder yang sama
 
